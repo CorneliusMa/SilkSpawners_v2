@@ -81,7 +81,7 @@ jobs:
           } >> "$RUNNER_TEMP/body"
 
       - if: steps.versions.outputs.plugin != '' || steps.versions.outputs.api != ''
-        uses: peter-evans/create-pull-request@v8.1.1
+        uses: peter-evans/create-pull-request@v8.1.3
         with:
           token: ${{ steps.app-token.outputs.token }}
           sign-commits: true
